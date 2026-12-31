@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><meta name="referrer" content="strict-origin">
+<title>2027년 신년 인사</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css"><link rel="stylesheet" href="common.css"><script src="config.js"></script></head><body><main><div class="box"><img id="pic" alt="2027 새해 복 많이 받으십시오"><div class="in"><p id="hi" style="font-weight:600"></p><div id="body"></div><p id="sign" style="margin:22px 0 0;white-space:pre-line"></p><a class="home" href="https://nanuriit.kr/">나누리아이티 홈페이지</a></div></div></main>
+<script>
+const $ = id => document.getElementById(id), q = new URLSearchParams(location.search);
+const un = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const show = c => {
+  const v = k => c[k] ?? CONFIG[k];
+  $('pic').src = v('IMAGE');
+  $('hi').textContent = c.n ? v('TITLE').replace(/\[직함\]|\[이름\]/g, m => m === '[직함]' ? c.t : c.n) : '안녕하세요,';
+  for (const s of c.BODY ? c.BODY.split(/\n+/) : CONFIG.BODY) { const p = document.createElement('p'); p.textContent = s; $('body').append(p); }
+  $('sign').textContent = v('SIGN');
+};
+(async () => {
+  const d = q.get('d');
+  if (!d) return show({});
+  try {
+    // 로그인한 발송 화면에서 만든 카드인지 서명으로 확인합니다.
+    const k = await crypto.subtle.importKey('jwk', CONFIG.SIGN_PUB, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']);
+    if (!await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, k, un(q.get('s') || ''), new TextEncoder().encode(d))) throw 0;
+    show(JSON.parse(new TextDecoder().decode(un(d))));
+  } catch { $('pic').remove(); $('hi').textContent = '카드를 열 수 없습니다. 카카오톡에서 받은 버튼을 다시 눌러주세요.'; }
+})();
+</script></body></html>
