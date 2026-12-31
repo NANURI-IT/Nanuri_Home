@@ -9,7 +9,7 @@ const item = {
 
 export default function CeoMessage() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="orb-float-slow absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-navy/[0.02] rounded-full blur-[100px]" />
 
       <motion.div

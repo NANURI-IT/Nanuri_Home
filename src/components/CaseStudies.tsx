@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const container = {
   hidden: {},
@@ -42,7 +43,7 @@ const cases = [
 
 export default function CaseStudies() {
   return (
-    <section id="cases" className="py-14 md:py-24 px-6 relative overflow-hidden scroll-mt-20">
+    <section id="cases" className="py-9 md:py-24 px-6 relative overflow-hidden scroll-mt-20">
       <div className="absolute inset-0 dot-grid opacity-20" />
 
       <div className="relative max-w-6xl mx-auto">
@@ -61,7 +62,7 @@ export default function CaseStudies() {
         </motion.div>
 
         <motion.div
-          className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-5"
+          className="mt-7 md:mt-16 swipe-row grid grid-cols-1 sm:grid-cols-2 gap-5"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -73,7 +74,7 @@ export default function CaseStudies() {
                 href="/about#history"
                 className="glass group relative rounded-2xl overflow-hidden transition-all duration-500 hover:-translate-y-1 block h-full"
               >
-                <div className="relative z-10 p-8">
+                <div className="relative z-10 p-5 md:p-8">
                   <div className="flex items-center justify-between">
                     <span className="inline-flex items-center gap-1.5 card-meta font-semibold text-gold">
                       <span className="w-1.5 h-1.5 rounded-full bg-gold" />
@@ -83,11 +84,11 @@ export default function CaseStudies() {
                       {String(i + 1).padStart(2, "0")}
                     </span>
                   </div>
-                  <h3 className="mt-4 card-title font-semibold text-ink">{caseItem.title}</h3>
+                  <h3 className="mt-2.5 md:mt-4 card-title font-semibold text-ink">{caseItem.title}</h3>
                   <p className="mt-2 card-body text-body group-hover:text-ink transition-colors duration-400">
                     {caseItem.scope}
                   </p>
-                  <div className="mt-5 flex items-end justify-between gap-3">
+                  <div className="mt-3 md:mt-5 flex items-end justify-between gap-3">
                     <div className="flex flex-wrap gap-2">
                       {caseItem.tags.map((tag) => (
                         <span
@@ -110,6 +111,7 @@ export default function CaseStudies() {
             </motion.div>
           ))}
         </motion.div>
+        <SwipeDots count={cases.length} />
       </div>
     </section>
   );

@@ -78,7 +78,7 @@ function PillGroup({ title, subs, accent = false }: { title: string; subs: strin
 
 export default function StoWorkflow() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="absolute inset-0 dot-grid opacity-20" />
 
       <div className="relative max-w-6xl mx-auto">
@@ -99,7 +99,7 @@ export default function StoWorkflow() {
 
         {/* 대업무 1: 토큰증권 업무 구성도 */}
         <motion.div
-          className="glass mt-14 rounded-2xl p-5 sm:p-7"
+          className="glass mt-7 md:mt-14 rounded-2xl p-5 sm:p-7"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
@@ -153,7 +153,7 @@ export default function StoWorkflow() {
 
         {/* CTA */}
         <motion.div
-          className="mt-16 text-center"
+          className="mt-7 md:mt-16 text-center"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}

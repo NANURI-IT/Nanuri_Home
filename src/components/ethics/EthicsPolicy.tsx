@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -323,7 +324,7 @@ export default function EthicsPolicy() {
       </section>
 
       {/* ───────── CEO Message ───────── */}
-      <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+      <section className="py-9 md:py-24 px-6 relative overflow-hidden">
         <motion.div
           className="relative max-w-4xl mx-auto"
           initial="hidden"
@@ -420,7 +421,7 @@ export default function EthicsPolicy() {
       </section>
 
       {/* ───────── Vision & Core Principles ───────── */}
-      <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+      <section className="py-9 md:py-24 px-6 relative overflow-hidden">
         <div className="relative max-w-6xl mx-auto">
           <motion.div
             className="text-center"
@@ -442,7 +443,7 @@ export default function EthicsPolicy() {
           </motion.div>
 
           <motion.ul
-            className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"
+            className="mt-7 md:mt-14 swipe-row grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"
             variants={container}
             initial="hidden"
             whileInView="show"
@@ -474,11 +475,12 @@ export default function EthicsPolicy() {
               </motion.li>
             ))}
           </motion.ul>
+          <SwipeDots count={corePrinciples.length} />
         </div>
       </section>
 
       {/* ───────── 9 Core Policies ───────── */}
-      <section id="policies" className="py-14 md:py-24 px-6 relative overflow-hidden scroll-mt-24">
+      <section id="policies" className="py-9 md:py-24 px-6 relative overflow-hidden scroll-mt-24">
         <div className="relative max-w-6xl mx-auto">
           <motion.div
             className="text-center"
@@ -500,7 +502,7 @@ export default function EthicsPolicy() {
           </motion.div>
 
           <motion.ul
-            className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+            className="mt-7 md:mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
             variants={container}
             initial="hidden"
             whileInView="show"
@@ -540,7 +542,7 @@ export default function EthicsPolicy() {
       </section>
 
       {/* ───────── Stakeholder Commitments ───────── */}
-      <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+      <section className="py-9 md:py-24 px-6 relative overflow-hidden">
         <div className="relative max-w-6xl mx-auto">
           <motion.div
             className="text-center"
@@ -562,7 +564,7 @@ export default function EthicsPolicy() {
           </motion.div>
 
           <motion.ul
-            className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+            className="mt-7 md:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
             variants={container}
             initial="hidden"
             whileInView="show"
@@ -591,7 +593,7 @@ export default function EthicsPolicy() {
       </section>
 
       {/* ───────── Governance ───────── */}
-      <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+      <section className="py-9 md:py-24 px-6 relative overflow-hidden">
         <div className="relative max-w-5xl mx-auto">
           <motion.div
             className="text-center"
@@ -613,7 +615,7 @@ export default function EthicsPolicy() {
           </motion.div>
 
           <motion.ul
-            className="mt-14 grid grid-cols-1 sm:grid-cols-2 gap-4"
+            className="mt-7 md:mt-14 swipe-row grid grid-cols-1 sm:grid-cols-2 gap-4"
             variants={container}
             initial="hidden"
             whileInView="show"
@@ -623,7 +625,7 @@ export default function EthicsPolicy() {
               <motion.li
                 key={g.role}
                 variants={item} data-scroll-fade
-                className="glass glass-static group relative rounded-2xl p-7 sm:p-8 overflow-hidden"
+                className="glass glass-static group relative rounded-2xl p-5 sm:p-8 overflow-hidden"
               >
                 {/* Big watermark number */}
                 <span
@@ -677,11 +679,12 @@ export default function EthicsPolicy() {
               </motion.li>
             ))}
           </motion.ul>
+          <SwipeDots count={governance.length} />
         </div>
       </section>
 
       {/* ───────── Report CTA ───────── */}
-      <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+      <section className="py-9 md:py-24 px-6 relative overflow-hidden">
         <motion.div
           className="relative max-w-5xl mx-auto"
           initial="hidden"

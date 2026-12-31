@@ -84,7 +84,7 @@ function ThickVArrow() {
 
 export default function PropWorkflow() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="absolute inset-0 dot-grid opacity-20" />
 
       <div className="relative max-w-6xl mx-auto">
@@ -104,7 +104,7 @@ export default function PropWorkflow() {
         </motion.div>
 
         <motion.div
-          className="glass mt-14 rounded-2xl p-5 sm:p-8"
+          className="glass mt-7 md:mt-14 rounded-2xl p-5 sm:p-8"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
@@ -213,7 +213,7 @@ export default function PropWorkflow() {
 
         {/* CTA */}
         <motion.div
-          className="mt-16 text-center"
+          className="mt-7 md:mt-16 text-center"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}

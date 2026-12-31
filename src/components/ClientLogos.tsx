@@ -37,7 +37,7 @@ const clients = [
 
 export default function ClientLogos() {
   return (
-    <section className="py-20 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-20 px-6 relative overflow-hidden">
       <div className="relative max-w-4xl mx-auto">
         <motion.div
           className="text-center"
@@ -54,7 +54,7 @@ export default function ClientLogos() {
         </motion.div>
 
         <motion.div
-          className="mt-12 flex flex-wrap justify-center gap-3"
+          className="mt-6 md:mt-12 flex flex-wrap justify-center gap-1.5 md:gap-3"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -64,15 +64,15 @@ export default function ClientLogos() {
             <motion.div
               key={client.name}
               variants={logoItem} data-scroll-fade
-              className="glass group flex items-center gap-2.5 px-4 py-2.5 rounded-xl transition-all duration-300"
+              className="glass group flex items-center gap-1.5 px-2 py-1.5 rounded-lg md:gap-2.5 md:px-4 md:py-2.5 md:rounded-xl transition-all duration-300"
             >
               <div
-                className="w-7 h-7 rounded-lg flex items-center justify-center text-[10px] font-bold text-white shrink-0"
+                className="w-5 h-5 rounded-md text-[8px] md:w-7 md:h-7 md:rounded-lg md:text-[10px] flex items-center justify-center font-bold text-white shrink-0"
                 style={{ backgroundColor: client.color }}
               >
                 {client.logo}
               </div>
-              <span className="card-meta font-medium text-body group-hover:text-ink whitespace-nowrap transition-colors duration-300">
+              <span className="text-[13px] font-medium text-body group-hover:text-ink whitespace-nowrap transition-colors duration-300">
                 {client.name}
               </span>
             </motion.div>

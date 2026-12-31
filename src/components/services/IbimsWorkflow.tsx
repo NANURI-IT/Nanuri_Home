@@ -11,7 +11,7 @@ const item = {
 
 export default function IbimsWorkflow() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="absolute inset-0 dot-grid opacity-20" />
 
       <div className="relative max-w-5xl mx-auto">
@@ -30,7 +30,7 @@ export default function IbimsWorkflow() {
         </motion.div>
 
         <motion.div
-          className="glass mt-14 rounded-2xl overflow-hidden p-3 sm:p-10"
+          className="glass mt-7 md:mt-14 rounded-2xl overflow-hidden p-3 sm:p-10"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
@@ -39,14 +39,14 @@ export default function IbimsWorkflow() {
           <ZoomableImage
             src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ibims-workflow.webp`}
             alt="IBIMS 업무 구성도 - Deal 소싱부터 성과관리까지 전 과정"
-            width={1600}
-            height={1200}
+            width={1184}
+            height={982}
           />
         </motion.div>
 
         {/* CTA */}
         <motion.div
-          className="mt-16 text-center"
+          className="mt-7 md:mt-16 text-center"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}

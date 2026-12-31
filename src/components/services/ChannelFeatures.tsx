@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const item = {
   hidden: { opacity: 0, y: 32 },
@@ -73,7 +74,7 @@ const specialFeatures = [
 
 export default function ChannelFeatures() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="relative max-w-6xl mx-auto">
         <motion.div
           className="text-center"
@@ -93,7 +94,7 @@ export default function ChannelFeatures() {
 
         {/* 2x2 feature grid */}
         <motion.div
-          className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6"
+          className="mt-7 md:mt-16 swipe-row grid grid-cols-1 md:grid-cols-2 gap-6"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -103,21 +104,21 @@ export default function ChannelFeatures() {
             <motion.div
               key={f.title}
               variants={item} data-scroll-fade
-              className="glass rounded-2xl p-7 transition-all duration-400"
+              className="glass rounded-2xl p-5 md:p-7 transition-all duration-400"
             >
-              <div className="flex items-start gap-6">
+              <div className="flex flex-col md:flex-row md:items-start gap-3 md:gap-6">
                 {/* Left: circular icon + title */}
-                <div className="shrink-0 w-[110px] flex flex-col items-center text-center">
-                  <div className="w-20 h-20 rounded-full border-2 border-navy/20 bg-navy/5 flex items-center justify-center text-navy">
+                <div className="shrink-0 flex items-center gap-3 md:w-[110px] md:flex-col md:gap-0 md:text-center">
+                  <div className="shrink-0 w-12 h-12 max-md:[&_svg]:w-6 max-md:[&_svg]:h-6 md:w-20 md:h-20 rounded-full border-2 border-navy/20 bg-navy/5 flex items-center justify-center text-navy">
                     {f.icon}
                   </div>
-                  <h3 className="mt-3 card-meta font-bold text-navy leading-snug whitespace-pre-line">
+                  <h3 className="md:mt-3 card-meta font-bold text-navy leading-snug whitespace-pre-line">
                     {f.title}
                   </h3>
                 </div>
 
                 {/* Right: bullets */}
-                <ul className="flex-1 space-y-2.5 pt-2">
+                <ul className="flex-1 space-y-2.5 md:pt-2">
                   {f.bullets.map((b, i) => (
                     <li key={i} className="flex items-start gap-2.5">
                       <span className="mt-2 w-1.5 h-1.5 rounded-full bg-gold shrink-0" />
@@ -129,6 +130,7 @@ export default function ChannelFeatures() {
             </motion.div>
           ))}
         </motion.div>
+        <SwipeDots count={specialFeatures.length} />
       </div>
     </section>
   );

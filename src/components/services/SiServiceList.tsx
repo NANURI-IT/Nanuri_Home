@@ -28,7 +28,7 @@ const services = [
 
 export default function SiServiceList() {
   return (
-    <section className="py-20 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-20 px-6 relative overflow-hidden">
       <div className="relative max-w-4xl mx-auto">
         <motion.div
           className="text-center mb-12"

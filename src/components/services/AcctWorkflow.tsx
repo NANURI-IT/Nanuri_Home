@@ -11,7 +11,7 @@ const item = {
 
 export default function AcctWorkflow() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="absolute inset-0 dot-grid opacity-20" />
 
       <div className="relative max-w-4xl mx-auto">
@@ -31,7 +31,7 @@ export default function AcctWorkflow() {
         </motion.div>
 
         <motion.div
-          className="glass mt-14 rounded-2xl p-3 sm:p-10"
+          className="glass mt-7 md:mt-14 rounded-2xl p-3 sm:p-10"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
@@ -40,14 +40,14 @@ export default function AcctWorkflow() {
           <ZoomableImage
             src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/acct-workflow.webp`}
             alt="회계 시스템 업무 구성도 - 계정계, 회계시스템, 관리회계, 세무회계, 재무회계, 자금관리, 고정자산, 예산관리"
-            width={1200}
-            height={1500}
+            width={1208}
+            height={1554}
           />
         </motion.div>
 
         {/* CTA */}
         <motion.div
-          className="mt-16 text-center"
+          className="mt-7 md:mt-16 text-center"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}

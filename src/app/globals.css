@@ -694,6 +694,29 @@ body.word-keep-all * {
 }
 
 /* ═══════════════════════════════════════════════
+   MOBILE — 옆으로 넘기는 카드 (SwipeDots와 함께 사용)
+   ═══════════════════════════════════════════════ */
+@media (max-width: 767px) {
+  .swipe-row {
+    display: flex;
+    gap: 12px;
+    margin-inline: -24px;
+    padding: 4px 24px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 24px;
+    scrollbar-width: none;
+  }
+  .swipe-row::-webkit-scrollbar { display: none; }
+  .swipe-row > * {
+    flex: 0 0 82%;
+    max-width: 340px;
+    scroll-snap-align: start;
+  }
+}
+
+/* ═══════════════════════════════════════════════
    REDUCED MOTION
    ═══════════════════════════════════════════════ */
 @media (prefers-reduced-motion: reduce) {

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const container = {
   hidden: {},
@@ -118,7 +119,7 @@ const subAreas: SubArea[] = [
 
 export default function BusinessAreas() {
   return (
-    <section id="business" className="py-14 md:py-24 px-6 relative overflow-hidden scroll-mt-20">
+    <section id="business" className="py-9 md:py-24 px-6 relative overflow-hidden scroll-mt-20">
       <div className="orb-float-slow absolute -top-20 -right-20 w-80 h-80 bg-navy/[0.03] rounded-full blur-3xl" />
 
       <div className="relative max-w-6xl mx-auto">
@@ -138,7 +139,7 @@ export default function BusinessAreas() {
 
         {/* Hero: 금융 SI */}
         <motion.div
-          className="mt-16"
+          className="mt-7 md:mt-16"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
@@ -151,7 +152,7 @@ export default function BusinessAreas() {
             <div className="orb-float absolute top-[10%] left-[5%] w-[300px] h-[300px] bg-white/[0.03] rounded-full blur-[100px]" />
             <div className="orb-float-reverse absolute bottom-[10%] right-[10%] w-[200px] h-[200px] bg-gold/[0.06] rounded-full blur-[80px]" />
 
-            <div className="relative flex flex-col md:flex-row md:items-center gap-8 p-8 md:p-12">
+            <div className="relative flex flex-col md:flex-row md:items-center gap-8 p-5 md:p-12">
               <div className="shrink-0 hidden sm:block">
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white/[0.08] border border-white/[0.1] rounded-full mb-6">
                   <span className="relative flex h-2 w-2">
@@ -168,11 +169,11 @@ export default function BusinessAreas() {
               <div className="flex-1">
                 <h3 className="text-2xl md:text-3xl font-bold text-ink tracking-tight">{heroArea.title}</h3>
                 <p className="mt-1 card-meta text-dim tracking-wider font-medium uppercase">{heroArea.english}</p>
-                <p className="mt-5 card-body text-body max-w-2xl pb-10 md:pb-0">{heroArea.description}</p>
+                <p className="mt-3 md:mt-5 card-body text-body max-w-2xl pb-8 md:pb-0">{heroArea.description}</p>
               </div>
             </div>
 
-            <span className="absolute bottom-6 right-6 md:bottom-8 md:right-8 inline-flex items-center gap-2 card-meta font-semibold text-gold group-hover:gap-3 transition-all duration-300 whitespace-nowrap">
+            <span className="absolute bottom-5 right-5 md:bottom-8 md:right-8 inline-flex items-center gap-2 card-meta font-semibold text-gold group-hover:gap-3 transition-all duration-300 whitespace-nowrap">
               자세히 보기
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M5 12h14M12 5l7 7-7 7" />
@@ -198,7 +199,7 @@ export default function BusinessAreas() {
             }}
           >
             <div className="glass glass-static relative rounded-3xl overflow-hidden" style={{ cursor: "inherit" }}>
-              <div className="relative z-10 flex flex-col md:flex-row md:items-center gap-8 p-8 md:p-12">
+              <div className="relative z-10 flex flex-col md:flex-row md:items-center gap-8 p-5 md:p-12">
                 <div className="shrink-0 hidden sm:block">
                   <div
                     className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full mb-6"
@@ -226,10 +227,10 @@ export default function BusinessAreas() {
                   </div>
                 </div>
 
-                <div className="flex-1 min-w-0 pb-10 md:pb-0">
+                <div className="flex-1 min-w-0 pb-8 md:pb-0">
                   <h3 className="text-2xl md:text-3xl font-bold text-ink tracking-tight">{aiAxTeaser.title}</h3>
                   <p className="mt-1 card-meta text-body tracking-wider font-medium uppercase">{aiAxTeaser.english}</p>
-                  <p className="mt-5 card-body text-body max-w-2xl">{aiAxTeaser.description}</p>
+                  <p className="mt-3 md:mt-5 card-body text-body max-w-2xl">{aiAxTeaser.description}</p>
                   <p className="mt-3 card-body font-semibold text-ink">{aiAxTeaser.line}</p>
                   <ul className="mt-5 hidden sm:flex flex-wrap gap-2" aria-label="AI · AX 서비스 구성">
                     {aiAxTeaser.chips.map((c) => (
@@ -249,7 +250,7 @@ export default function BusinessAreas() {
                 </div>
               </div>
 
-              <span className="absolute bottom-6 right-6 md:bottom-8 md:right-8 z-10 inline-flex items-center gap-2 card-meta font-semibold text-navy group-hover:gap-3 transition-all duration-300 whitespace-nowrap">
+              <span className="absolute bottom-5 right-5 md:bottom-8 md:right-8 z-10 inline-flex items-center gap-2 card-meta font-semibold text-navy group-hover:gap-3 transition-all duration-300 whitespace-nowrap">
                 자세히 보기
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M5 12h14M12 5l7 7-7 7" />
@@ -261,7 +262,7 @@ export default function BusinessAreas() {
 
         {/* Sub-area cards */}
         <motion.div
-          className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"
+          className="mt-6 swipe-row grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -269,7 +270,7 @@ export default function BusinessAreas() {
         >
           {subAreas.map((area) => {
             const cardInner = (
-              <div className="relative z-10 p-7 h-full flex flex-col">
+              <div className="relative z-10 p-5 md:p-7 h-full flex flex-col">
                 {/* Icon box with accent color + blur glow (hidden on mobile) */}
                 <div
                   className="relative w-12 h-12 rounded-2xl hidden sm:flex items-center justify-center transition-all duration-400"
@@ -294,11 +295,11 @@ export default function BusinessAreas() {
                 >
                   {area.english}
                 </p>
-                <p className="mt-4 card-body text-body flex-1">
+                <p className="mt-2.5 md:mt-4 card-body text-body flex-1">
                   {area.description}
                 </p>
                 {area.href ? (
-                  <div className="mt-5 flex items-center justify-between">
+                  <div className="mt-3 md:mt-5 flex items-center justify-between">
                     <span
                       className="inline-flex items-center gap-1.5 card-kicker font-semibold uppercase tracking-[0.1em] opacity-0 -translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300"
                       style={{ color: area.accent, fontFamily: "var(--font-space-mono), monospace" }}
@@ -343,6 +344,7 @@ export default function BusinessAreas() {
             );
           })}
         </motion.div>
+        <SwipeDots count={subAreas.length} />
       </div>
     </section>
   );

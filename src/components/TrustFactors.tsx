@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const container = {
   hidden: {},
@@ -32,7 +33,7 @@ const trustItems = [
 
 export default function TrustFactors() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="orb-float-slow absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-navy/[0.02] rounded-full blur-[100px]" />
 
       <div className="relative max-w-6xl mx-auto">
@@ -51,7 +52,7 @@ export default function TrustFactors() {
         </motion.div>
 
         <motion.div
-          className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-5"
+          className="mt-7 md:mt-16 swipe-row grid grid-cols-1 md:grid-cols-3 gap-5"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -63,11 +64,11 @@ export default function TrustFactors() {
               variants={item} data-scroll-fade
               className="glass glass-static group relative rounded-2xl overflow-hidden transition-shadow duration-500"
             >
-              <div className="relative z-10 p-8 text-center">
+              <div className="relative z-10 p-5 md:p-8 text-center">
                 <div className="w-14 h-14 mx-auto rounded-2xl bg-white/[0.08] flex items-center justify-center text-body group-hover:text-gold group-hover:bg-gold/10 group-hover:shadow-md group-hover:shadow-gold/25 transition-all duration-400">
                   {trustItem.icon}
                 </div>
-                <h3 className="mt-6 card-title font-bold text-ink leading-snug whitespace-pre-line">
+                <h3 className="mt-3 md:mt-6 card-title font-bold text-ink leading-snug whitespace-pre-line">
                   {trustItem.title}
                 </h3>
                 <p className="mt-3 card-body text-body group-hover:text-ink transition-colors duration-400">
@@ -77,6 +78,7 @@ export default function TrustFactors() {
             </motion.div>
           ))}
         </motion.div>
+        <SwipeDots count={trustItems.length} />
       </div>
     </section>
   );

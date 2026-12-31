@@ -10,10 +10,10 @@ export default function Footer() {
       className="relative overflow-hidden border-t"
       style={{ borderColor: "var(--color-glass-border)" }}
     >
-      <div className="max-w-7xl mx-auto px-6 sm:px-10 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr_1fr] gap-10 mb-12">
+      <div className="max-w-7xl mx-auto px-6 sm:px-10 py-9 md:py-16">
+        <div className="grid grid-cols-2 md:grid-cols-[2fr_1fr_1fr_1fr] gap-x-5 gap-y-7 md:gap-10 mb-7 md:mb-12">
           {/* Brand */}
-          <div>
+          <div className="col-span-2 md:col-span-1">
             <Link href="/" className="mb-4 inline-flex items-center gap-3.5">
               <span className="relative h-10 w-10 shrink-0">
                 <Image
@@ -64,7 +64,7 @@ export default function Footer() {
           </FooterCol>
 
           {/* Contact */}
-          <FooterCol title="Contact">
+          <FooterCol title="Contact" className="col-span-2 md:col-span-1">
             <FooterLink href="mailto:info@nanuriit.kr">info@nanuriit.kr</FooterLink>
             <FooterLink href="tel:02-6959-0319">02.6959.0319</FooterLink>
             <span
@@ -117,9 +117,9 @@ export default function Footer() {
   );
 }
 
-function FooterCol({ title, children }: { title: string; children: React.ReactNode }) {
+function FooterCol({ title, className, children }: { title: string; className?: string; children: React.ReactNode }) {
   return (
-    <div>
+    <div className={className}>
       <h4
         className="nav-text text-[16px] md:text-[14px] font-semibold mb-4"
         style={{ color: "var(--color-accent-cyan)" }}

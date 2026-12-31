@@ -39,7 +39,7 @@ const contactInfo = [
 
 export default function Location() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-line to-transparent" />
 
       <div className="relative max-w-6xl mx-auto">
@@ -58,7 +58,7 @@ export default function Location() {
         </motion.div>
 
         <motion.div
-          className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-5"
+          className="mt-7 md:mt-16 grid grid-cols-1 md:grid-cols-3 gap-5"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}

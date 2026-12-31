@@ -272,7 +272,7 @@ function BarChart({ series }: { series: FinancialSeries }) {
 
 export default function BusinessPerformance() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div
         className="orb-float-slow absolute top-1/3 right-[5%] w-[400px] h-[400px] rounded-full blur-[100px]"
         style={{ background: "rgba(0, 212, 255, 0.04)" }}
@@ -297,7 +297,7 @@ export default function BusinessPerformance() {
 
         {/* Business areas grid */}
         <motion.ul
-          className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+          className="mt-7 md:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
           variants={container}
           initial="hidden"
           whileInView="show"

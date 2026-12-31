@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const item = {
   hidden: { opacity: 0, y: 32 },
@@ -47,7 +48,7 @@ const features = [
 
 export default function AcctFeatures() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="relative max-w-6xl mx-auto">
         <motion.div
           className="text-center"
@@ -61,7 +62,7 @@ export default function AcctFeatures() {
         </motion.div>
 
         <motion.div
-          className="mt-16 grid grid-cols-1 lg:grid-cols-3 gap-5"
+          className="mt-7 md:mt-16 swipe-row grid grid-cols-1 lg:grid-cols-3 gap-5"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -73,7 +74,7 @@ export default function AcctFeatures() {
               variants={item} data-scroll-fade
               className="glass glass-static group relative rounded-2xl overflow-hidden transition-shadow duration-500"
             >
-              <div className="relative z-10 p-8">
+              <div className="relative z-10 p-5 md:p-8">
                 <div className="w-12 h-12 rounded-2xl bg-white/[0.08] flex items-center justify-center text-body group-hover:text-gold group-hover:bg-gold/10 transition-all duration-400">
                   {f.icon}
                 </div>
@@ -90,6 +91,7 @@ export default function AcctFeatures() {
             </motion.div>
           ))}
         </motion.div>
+        <SwipeDots count={features.length} />
       </div>
     </section>
   );

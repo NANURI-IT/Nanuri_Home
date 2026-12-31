@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const item = {
   hidden: { opacity: 0, y: 32 },
@@ -42,7 +43,7 @@ const aspects = [
 
 export default function SiCustomerSystem() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="relative max-w-6xl mx-auto">
         <motion.div
           className="text-center"
@@ -61,7 +62,7 @@ export default function SiCustomerSystem() {
 
         {/* Life Cycle Diagram */}
         <motion.div
-          className="mt-16 relative"
+          className="mt-7 md:mt-16 relative"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
@@ -77,7 +78,7 @@ export default function SiCustomerSystem() {
 
           {/* Surrounding aspects */}
           <motion.div
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"
+            className="swipe-row grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4"
             variants={container}
             initial="hidden"
             whileInView="show"
@@ -97,6 +98,7 @@ export default function SiCustomerSystem() {
               </motion.div>
             ))}
           </motion.div>
+          <SwipeDots count={aspects.length} />
         </motion.div>
       </div>
     </section>

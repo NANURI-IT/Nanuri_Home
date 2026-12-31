@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import ZoomableImage from "@/components/ui/ZoomableImage";
+import SwipeDots from "@/components/ui/SwipeDots";
 
 const item = {
   hidden: { opacity: 0, y: 32 },
@@ -72,7 +73,7 @@ const ideAreas = [
 
 export default function ChannelFunctions() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="absolute inset-0 dot-grid opacity-20" />
 
       <div className="relative max-w-6xl mx-auto">
@@ -102,8 +103,8 @@ export default function ChannelFunctions() {
           <ZoomableImage
             src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/channel-functions.webp`}
             alt="채널 서비스 주요 기능 - Query 편집기, 시뮬레이터, 업무별 컨트롤 화면"
-            width={1920}
-            height={1080}
+            width={1224}
+            height={724}
           />
         </motion.div>
 
@@ -132,7 +133,7 @@ export default function ChannelFunctions() {
 
         {/* 3 feature cards */}
         <motion.div
-          className="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-5"
+          className="mt-10 swipe-row grid grid-cols-1 lg:grid-cols-3 gap-5"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -144,7 +145,7 @@ export default function ChannelFunctions() {
               variants={item} data-scroll-fade
               className="glass glass-static group relative rounded-2xl overflow-hidden transition-shadow duration-500"
             >
-              <div className="relative z-10 p-8">
+              <div className="relative z-10 p-5 md:p-8">
                 <div className="w-12 h-12 rounded-2xl bg-white/[0.08] flex items-center justify-center text-body group-hover:text-gold group-hover:bg-gold/10 transition-all duration-400">
                   {f.icon}
                 </div>
@@ -162,6 +163,7 @@ export default function ChannelFunctions() {
             </motion.div>
           ))}
         </motion.div>
+        <SwipeDots count={features.length} />
 
         {/* Development stack banner */}
         <motion.div
@@ -183,7 +185,7 @@ export default function ChannelFunctions() {
 
         {/* CTA */}
         <motion.div
-          className="mt-16 text-center"
+          className="mt-7 md:mt-16 text-center"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}

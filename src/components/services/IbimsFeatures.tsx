@@ -10,7 +10,7 @@ const item = {
 
 export default function IbimsFeatures() {
   return (
-    <section className="py-14 md:py-24 px-6 relative overflow-hidden">
+    <section className="py-9 md:py-24 px-6 relative overflow-hidden">
       <div className="relative max-w-5xl mx-auto">
         <motion.div
           className="text-center"
@@ -30,7 +30,7 @@ export default function IbimsFeatures() {
         </motion.div>
 
         <motion.div
-          className="glass mt-14 rounded-2xl overflow-hidden p-3 sm:p-10"
+          className="glass mt-7 md:mt-14 rounded-2xl overflow-hidden p-3 sm:p-10"
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
@@ -39,8 +39,8 @@ export default function IbimsFeatures() {
           <ZoomableImage
             src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ibims-features.webp`}
             alt="IBIMS 특장점 - IB/PI Deal 관리, Deal 실행 및 투자자산 관리, IB/PI 투자자산 관리"
-            width={1600}
-            height={900}
+            width={1224}
+            height={636}
           />
         </motion.div>
       </div>

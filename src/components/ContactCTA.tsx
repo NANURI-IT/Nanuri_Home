@@ -64,7 +64,7 @@ export default function ContactCTA() {
             aria-hidden="true"
           />
 
-          <div className="relative text-center px-8 sm:px-14 py-16 sm:py-20">
+          <div className="relative text-center px-8 sm:px-14 py-9 sm:py-20">
             <div
               className="inline-flex items-center gap-3 text-[11px] uppercase tracking-[0.15em] mb-5"
               style={{ color: "var(--color-accent-cyan)", fontFamily: "var(--font-space-mono), monospace" }}
@@ -86,7 +86,7 @@ export default function ContactCTA() {
               나누리아이티와 함께 맞춤형 금융 솔루션 도입을 문의하세요
             </p>
 
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <div className="mt-6 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Link
                 href="/contact"
                 className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full text-[14px] font-bold transition-all duration-300 hover:-translate-y-1"
@@ -113,7 +113,7 @@ export default function ContactCTA() {
 
         {/* Contact info cards */}
         <motion.div
-          className="mt-8 grid grid-cols-1 sm:grid-cols-[1fr_1.2fr_1.8fr] gap-4"
+          className="mt-4 sm:mt-8 grid grid-cols-1 sm:grid-cols-[1fr_1.2fr_1.8fr] gap-2.5 sm:gap-4"
           variants={container}
           initial="hidden"
           whileInView="show"
@@ -137,7 +137,7 @@ export default function ContactCTA() {
                   >
                     {info.label}
                   </p>
-                  <p className="mt-1 card-body text-ink font-medium whitespace-nowrap">
+                  <p className="mt-1 card-body text-ink font-medium sm:whitespace-nowrap break-keep">
                     {info.value}
                   </p>
                   {info.detail && (
@@ -152,12 +152,12 @@ export default function ContactCTA() {
                 {info.href ? (
                   <a
                     href={info.href}
-                    className="glass rounded-2xl p-6 flex flex-col items-center gap-3 text-center h-full hover:brightness-110 transition-all duration-200 cursor-pointer"
+                    className="glass rounded-2xl px-5 py-3.5 sm:p-6 flex sm:flex-col items-center gap-3.5 sm:gap-3 sm:text-center h-full hover:brightness-110 transition-all duration-200 cursor-pointer"
                   >
                     {content}
                   </a>
                 ) : (
-                  <div className="glass glass-static rounded-2xl p-6 flex flex-col items-center gap-3 text-center h-full">
+                  <div className="glass glass-static rounded-2xl px-5 py-3.5 sm:p-6 flex sm:flex-col items-center gap-3.5 sm:gap-3 sm:text-center h-full">
                     {content}
                   </div>
                 )}
