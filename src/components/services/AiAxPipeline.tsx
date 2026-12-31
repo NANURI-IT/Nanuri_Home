@@ -110,7 +110,7 @@ export default function AiAxPipeline() {
           {STEPS.map((step, i) => {
             const human = step.role === "human";
             return (
-              <motion.li key={step.no} variants={fadeUpSm} className="relative">
+              <motion.li key={step.no} variants={fadeUpSm} data-scroll-fade className="relative">
                 <div
                   className={cn("h-full rounded-2xl p-4 sm:p-5", human ? "aiax-gate-band" : "border border-line")}
                   style={human ? undefined : { background: "var(--aiax-node-bg)" }}

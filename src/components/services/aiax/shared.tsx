@@ -102,7 +102,7 @@ export function SectionHeader({
       initial="hidden"
       whileInView="show"
       viewport={VIEWPORT}
-      variants={fadeUp}
+      variants={fadeUp} data-scroll-fade
     >
       <div className={cn("flex flex-wrap items-center gap-x-3 gap-y-2", align === "center" && "justify-center")}>
         <Eyebrow>{eyebrow}</Eyebrow>

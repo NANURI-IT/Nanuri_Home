@@ -153,7 +153,7 @@ export default function EthicsReport() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span
             className="text-[11px] font-semibold uppercase tracking-[0.2em]"
@@ -183,7 +183,7 @@ export default function EthicsReport() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               Protection Promise
@@ -203,7 +203,7 @@ export default function EthicsReport() {
             {protections.map((p) => (
               <motion.li
                 key={p.title}
-                variants={item}
+                variants={item} data-scroll-fade
                 className="glass glass-static rounded-2xl p-6 group"
               >
                 <div
@@ -228,7 +228,7 @@ export default function EthicsReport() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span
               className="text-[11px] tracking-[0.2em] font-bold uppercase"
@@ -272,7 +272,7 @@ export default function EthicsReport() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               Report Form
@@ -291,7 +291,7 @@ export default function EthicsReport() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-60px" }}
-            variants={item}
+            variants={item} data-scroll-fade
             onSubmit={(e) => {
               if (!canSubmit) {
                 e.preventDefault();
@@ -536,7 +536,7 @@ export default function EthicsReport() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               Alternative Channels
@@ -556,7 +556,7 @@ export default function EthicsReport() {
             whileInView="show"
             viewport={{ once: true, margin: "-60px" }}
           >
-            <motion.li variants={item} className="glass glass-static rounded-2xl p-6">
+            <motion.li variants={item} data-scroll-fade className="glass glass-static rounded-2xl p-6">
               <div
                 className="w-11 h-11 rounded-xl flex items-center justify-center mb-4"
                 style={{ background: "rgba(0, 212, 255, 0.12)", color: "var(--color-accent-cyan)" }}
@@ -576,7 +576,7 @@ export default function EthicsReport() {
               </a>
             </motion.li>
 
-            <motion.li variants={item} className="glass glass-static rounded-2xl p-6">
+            <motion.li variants={item} data-scroll-fade className="glass glass-static rounded-2xl p-6">
               <div
                 className="w-11 h-11 rounded-xl flex items-center justify-center mb-4"
                 style={{ background: "rgba(0, 212, 255, 0.12)", color: "var(--color-accent-cyan)" }}
@@ -596,7 +596,7 @@ export default function EthicsReport() {
               <p className="mt-1 text-[12px] text-dim">평일 09:00–18:00</p>
             </motion.li>
 
-            <motion.li variants={item} className="glass glass-static rounded-2xl p-6">
+            <motion.li variants={item} data-scroll-fade className="glass glass-static rounded-2xl p-6">
               <div
                 className="w-11 h-11 rounded-xl flex items-center justify-center mb-4"
                 style={{ background: "rgba(0, 212, 255, 0.12)", color: "var(--color-accent-cyan)" }}
@@ -626,7 +626,7 @@ export default function EthicsReport() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               Process
@@ -646,7 +646,7 @@ export default function EthicsReport() {
             {process.map((p, i) => (
               <motion.li
                 key={p.step}
-                variants={item}
+                variants={item} data-scroll-fade
                 className="glass glass-static rounded-2xl p-6 relative"
               >
                 <span

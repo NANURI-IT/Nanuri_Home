@@ -25,7 +25,7 @@ function StickyChar({
   return (
     <motion.span
       style={{ opacity, y, filter, display: "inline-block" }}
-      className={index >= 6 ? "gradient-text-inline" : ""}
+      className={`sticky-char ${index >= 6 ? "gradient-text-inline" : ""}`}
     >
       {char === " " ? "\u00A0" : char}
     </motion.span>
@@ -200,7 +200,7 @@ export default function HeroSection() {
           style={{ scaleX: lineScaleX, background: "var(--color-glass-border)" }}
         />
         <div
-          className="backdrop-blur-xl"
+          className="sticky-bar backdrop-blur-xl"
           style={{ background: "var(--color-glass-bg)" }}
         >
           <div className="max-w-7xl mx-auto px-6 py-2.5">

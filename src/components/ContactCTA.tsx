@@ -50,7 +50,7 @@ export default function ContactCTA() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           {/* Rotating conic gradient background */}
           <div
@@ -148,7 +148,7 @@ export default function ContactCTA() {
             );
 
             return (
-              <motion.div key={info.label} variants={item}>
+              <motion.div key={info.label} variants={item} data-scroll-fade>
                 {info.href ? (
                   <a
                     href={info.href}

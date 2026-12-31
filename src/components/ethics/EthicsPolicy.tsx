@@ -264,7 +264,7 @@ export default function EthicsPolicy() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span
             className="text-[11px] font-semibold uppercase tracking-[0.2em]"
@@ -329,7 +329,7 @@ export default function EthicsPolicy() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <div
             className="rounded-2xl p-px overflow-hidden"
@@ -427,7 +427,7 @@ export default function EthicsPolicy() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               Vision & Principles
@@ -451,7 +451,7 @@ export default function EthicsPolicy() {
             {corePrinciples.map((p, i) => (
               <motion.li
                 key={p.title}
-                variants={item}
+                variants={item} data-scroll-fade
                 className="glass glass-static rounded-2xl p-6 group"
               >
                 <div
@@ -485,7 +485,7 @@ export default function EthicsPolicy() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               9 Core Policies
@@ -509,7 +509,7 @@ export default function EthicsPolicy() {
             {corePolicies.map((p) => (
               <motion.li
                 key={p.no}
-                variants={item}
+                variants={item} data-scroll-fade
                 className="glass glass-static rounded-2xl p-6 sm:p-7 group relative overflow-hidden"
               >
                 <div className="flex items-start gap-4">
@@ -547,7 +547,7 @@ export default function EthicsPolicy() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               Stakeholder Commitments
@@ -571,7 +571,7 @@ export default function EthicsPolicy() {
             {stakeholders.map((s) => (
               <motion.li
                 key={s.label}
-                variants={item}
+                variants={item} data-scroll-fade
                 className="glass glass-static rounded-2xl p-6 flex items-start gap-4"
               >
                 <div
@@ -598,7 +598,7 @@ export default function EthicsPolicy() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-80px" }}
-            variants={item}
+            variants={item} data-scroll-fade
           >
             <span className="text-xs font-semibold text-navy tracking-widest uppercase">
               Governance
@@ -622,7 +622,7 @@ export default function EthicsPolicy() {
             {governance.map((g, i) => (
               <motion.li
                 key={g.role}
-                variants={item}
+                variants={item} data-scroll-fade
                 className="glass glass-static group relative rounded-2xl p-7 sm:p-8 overflow-hidden"
               >
                 {/* Big watermark number */}
@@ -687,7 +687,7 @@ export default function EthicsPolicy() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <div
             className="rounded-3xl p-px overflow-hidden"
@@ -759,7 +759,7 @@ export default function EthicsPolicy() {
         <motion.div
           className="max-w-4xl mx-auto pt-10 border-t"
           style={{ borderColor: "var(--color-glass-border)" }}
-          initial={{ opacity: 0 }}
+          data-scroll-fade initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}

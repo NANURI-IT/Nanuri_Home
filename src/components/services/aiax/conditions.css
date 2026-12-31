@@ -10,7 +10,7 @@
      카드가 화면에 들어오면(framer onViewportEnter) "shown"으로 바뀌어 펼쳐집니다.
      잘린 요소를 관찰하지 않으므로 어느 폭에서도 숨은 채로 남지 않습니다.
    - 지연(--aiax-cond-delay)은 카드마다 인라인으로 줍니다(3열에서 왼쪽부터 같은 리듬). 대시는 칸보다 0.2초 늦게. */
-@media screen and (prefers-reduced-motion: no-preference) {
+@media screen and (min-width: 768px) and (prefers-reduced-motion: no-preference) {
   .aiax-conditions-item[data-reveal="armed"] .aiax-conditions-panel {
     clip-path: inset(100% 0 0 0);
   }

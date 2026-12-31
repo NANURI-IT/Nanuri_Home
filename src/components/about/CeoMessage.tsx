@@ -17,7 +17,7 @@ export default function CeoMessage() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-80px" }}
-        variants={item}
+        variants={item} data-scroll-fade
       >
         <div
           className="rounded-2xl p-px overflow-hidden"

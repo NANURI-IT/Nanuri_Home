@@ -310,13 +310,20 @@ body.word-keep-all * {
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, transparent 60%);
   pointer-events: none;
 }
-.glass:hover {
-  background: var(--color-glass-hover);
-  transform: translateY(-4px);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 212, 255, 0.05);
+/* 터치 기기는 스크롤하려고 손만 대도 :hover가 걸려 카드가 번쩍이므로, 마우스가 있을 때만 적용합니다. */
+@media (hover: hover) {
+  .glass:hover {
+    background: var(--color-glass-hover);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 40px rgba(0, 212, 255, 0.05);
+  }
+  [data-theme="light"] .glass:hover {
+    box-shadow: 0 20px 60px rgba(74, 106, 133, 0.1), 0 0 40px rgba(212, 148, 58, 0.05);
+  }
 }
-[data-theme="light"] .glass:hover {
-  box-shadow: 0 20px 60px rgba(74, 106, 133, 0.1), 0 0 40px rgba(212, 148, 58, 0.05);
+/* 등장 애니메이션(framer-motion)의 transform과 CSS transition이 겹치지 않게 합니다. */
+@media (hover: none) {
+  .glass { transition: background 0.4s, box-shadow 0.4s, border-color 0.4s; }
 }
 
 /* Static glass card (non-clickable, info only) - no hover effects */
@@ -332,11 +339,11 @@ body.word-keep-all * {
   box-shadow: none;
 }
 
-/* Mobile: reduce backdrop-filter blur for performance */
+/* Mobile: 3D 배경이 꺼져 있어 카드 블러는 보이는 효과가 거의 없고, 등장 애니메이션 중 깜빡임만 만들어 끕니다. */
 @media (max-width: 767px) {
   .glass {
-    -webkit-backdrop-filter: blur(12px) saturate(1.2);
-    backdrop-filter: blur(12px) saturate(1.2);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
   .dropdown-panel {
     -webkit-backdrop-filter: blur(16px) saturate(1.4);
@@ -660,6 +667,31 @@ body.word-keep-all * {
   to   { transform: scaleX(1); transform-origin: left; }
 }
 .bar-grow { animation: barGrow 3s ease-in-out infinite alternate; transform-origin: left; }
+
+/* ═══════════════════════════════════════════════
+   MOBILE — 스크롤 중 깜빡임 방지
+   ═══════════════════════════════════════════════ */
+/* 스크롤 등장 효과(data-scroll-fade)는 휴대폰·터치 기기에서 끄고 처음부터 보여줍니다. */
+@media (max-width: 767px), (hover: none) and (pointer: coarse) {
+  [data-scroll-fade] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+@media (max-width: 767px) {
+  .orb-float,
+  .orb-float-reverse,
+  .orb-float-slow,
+  .conic-rotate,
+  .gradient-text,
+  [data-theme="light"] .gradient-text { animation: none; }
+  .sticky-char { filter: none !important; }
+  .sticky-bar {
+    background: var(--color-bg) !important;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
 
 /* ═══════════════════════════════════════════════
    REDUCED MOTION

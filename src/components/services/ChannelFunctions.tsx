@@ -81,7 +81,7 @@ export default function ChannelFunctions() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-[13px] font-semibold text-navy tracking-widest uppercase">Main Function</span>
           <h2 className="mt-3 text-[28px] md:text-[36px] font-bold text-ink tracking-tight">주요 기능</h2>
@@ -97,7 +97,7 @@ export default function ChannelFunctions() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <ZoomableImage
             src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/channel-functions.webp`}
@@ -118,7 +118,7 @@ export default function ChannelFunctions() {
           {ideAreas.map((area) => (
             <motion.div
               key={area.title}
-              variants={item}
+              variants={item} data-scroll-fade
               className="pl-4 border-l-[3px] relative"
               style={{ borderColor: area.color }}
             >
@@ -141,7 +141,7 @@ export default function ChannelFunctions() {
           {features.map((f) => (
             <motion.div
               key={f.title}
-              variants={item}
+              variants={item} data-scroll-fade
               className="glass glass-static group relative rounded-2xl overflow-hidden transition-shadow duration-500"
             >
               <div className="relative z-10 p-8">
@@ -169,7 +169,7 @@ export default function ChannelFunctions() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <div className="relative grid sm:grid-cols-2 lg:grid-cols-4 gap-0 divide-y sm:divide-y-0 sm:divide-x divide-white/[0.08]">
             {devStack.map((d) => (
@@ -187,7 +187,7 @@ export default function ChannelFunctions() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <Link
             href="/contact"

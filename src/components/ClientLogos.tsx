@@ -44,7 +44,7 @@ export default function ClientLogos() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Partners</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">주요 고객사</h2>
@@ -63,7 +63,7 @@ export default function ClientLogos() {
           {clients.map((client) => (
             <motion.div
               key={client.name}
-              variants={logoItem}
+              variants={logoItem} data-scroll-fade
               className="glass group flex items-center gap-2.5 px-4 py-2.5 rounded-xl transition-all duration-300"
             >
               <div

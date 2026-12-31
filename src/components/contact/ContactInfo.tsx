@@ -65,7 +65,7 @@ export default function ContactInfo() {
           const content = (
             <motion.div
               key={info.label}
-              variants={item}
+              variants={item} data-scroll-fade
               className="glass rounded-2xl p-6 flex items-center gap-4"
             >
               <div
@@ -107,7 +107,7 @@ export default function ContactInfo() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-60px" }}
-        variants={item}
+        variants={item} data-scroll-fade
       >
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3163.5!2d126.8916!3d37.5347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357c9ed5c14b5b0d%3A0x0!2z7ISc7Jq47Yq567OE7IucIOyYgeuTse2PrOq1rCDshKDsnKDroZw0Oeq4uCAyMw!5e0!3m2!1sko!2skr!4v1"

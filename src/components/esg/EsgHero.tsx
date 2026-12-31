@@ -59,7 +59,7 @@ export default function EsgHero() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
-        variants={item}
+        variants={item} data-scroll-fade
       >
         <span
           className="text-[11px] font-semibold uppercase tracking-[0.2em]"

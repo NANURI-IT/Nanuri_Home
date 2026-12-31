@@ -279,7 +279,7 @@ export default function AiAxConditions() {
                 key={c.tag}
                 role="listitem"
                 custom={i}
-                variants={CARD_IN}
+                variants={CARD_IN} data-scroll-fade
                 initial="hidden"
                 whileInView="show"
                 viewport={VIEWPORT_GRID}
@@ -362,7 +362,7 @@ export default function AiAxConditions() {
             return (
               <motion.li
                 key={r.date}
-                variants={fadeUpSm}
+                variants={fadeUpSm} data-scroll-fade
                 className="rounded-2xl border border-line p-4 md:p-6 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-1 md:flex md:items-baseline md:gap-5"
                 style={{ background: "var(--aiax-node-bg)" }}
               >
@@ -384,7 +384,7 @@ export default function AiAxConditions() {
 
         <motion.p
           className="mt-4 text-[14px] sm:text-[13px] text-body leading-relaxed"
-          variants={fadeUpSm}
+          variants={fadeUpSm} data-scroll-fade
           initial="hidden"
           whileInView="show"
           viewport={VIEWPORT}

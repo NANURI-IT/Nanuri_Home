@@ -192,7 +192,7 @@ export default function ContactForm() {
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, margin: "-80px" }}
-      variants={item}
+      variants={item} data-scroll-fade
     >
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>

@@ -19,7 +19,7 @@ export default function IbimsHero() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
-        variants={item}
+        variants={item} data-scroll-fade
       >
         <span className="glass inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-medium mb-6" style={{ color: "var(--color-accent-cyan)", fontFamily: "var(--font-space-mono), monospace" }}>
           <span className="relative flex h-2 w-2">

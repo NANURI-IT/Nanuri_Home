@@ -26,7 +26,7 @@ export default function Vision() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Vision</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">
@@ -45,7 +45,7 @@ export default function Vision() {
               initial="hidden"
               whileInView="show"
               viewport={{ once: true, margin: "-60px" }}
-              variants={slideLeft}
+              variants={slideLeft} data-scroll-fade
             >
               <h3 className="text-2xl md:text-3xl font-bold text-ink tracking-tight">창조적인 혁신</h3>
               <p className="mt-2 card-body text-dim tracking-wide">
@@ -61,7 +61,7 @@ export default function Vision() {
               initial="hidden"
               whileInView="show"
               viewport={{ once: true, margin: "-60px" }}
-              variants={slideRight}
+              variants={slideRight} data-scroll-fade
               className="flex items-center justify-center"
             >
               <div className="p-8 rounded-2xl bg-white/[0.06] border border-white/[0.08]">

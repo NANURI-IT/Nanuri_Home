@@ -62,7 +62,7 @@ export default function CompanySummary() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">About Us</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">
@@ -83,7 +83,7 @@ export default function CompanySummary() {
           {summaryItems.map((cardItem, i) => (
             <motion.div
               key={cardItem.title}
-              variants={item}
+              variants={item} data-scroll-fade
               className="glass glass-static group relative rounded-2xl overflow-hidden transition-shadow duration-500"
             >
               <div className="relative z-10 p-7">
@@ -93,7 +93,7 @@ export default function CompanySummary() {
                 <div className="hidden sm:flex w-12 h-12 rounded-xl bg-white/[0.08] items-center justify-center text-body group-hover:text-gold group-hover:bg-gold/10 group-hover:shadow-md group-hover:shadow-gold/25 transition-all duration-400">
                   {cardItem.icon}
                 </div>
-                <h3 className="mt-5 card-body font-semibold text-white">{cardItem.title}</h3>
+                <h3 className="mt-5 card-body font-semibold text-ink">{cardItem.title}</h3>
                 <p className="mt-2.5 card-body text-body group-hover:text-ink transition-colors duration-400">
                   {cardItem.description}
                 </p>

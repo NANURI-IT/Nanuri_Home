@@ -106,7 +106,7 @@ export default function AiAxCta() {
       <div className="relative max-w-5xl mx-auto">
         <motion.div
           className="aiax-gborder aiax-cta-reveal rounded-3xl p-px"
-          variants={fadeUp}
+          variants={fadeUp} data-scroll-fade
           initial="hidden"
           whileInView="show"
           viewport={VIEWPORT}
@@ -250,7 +250,7 @@ export default function AiAxCta() {
                 viewport={VIEWPORT_GRID}
               >
                 {CTA.questions.map((q, i) => (
-                  <motion.li key={q} variants={fadeUpSm} className="aiax-cta-reveal flex items-baseline gap-2.5 sm:gap-3">
+                  <motion.li key={q} variants={fadeUpSm} data-scroll-fade className="aiax-cta-reveal flex items-baseline gap-2.5 sm:gap-3">
                     <span aria-hidden="true" className="shrink-0 text-[12px] font-bold tracking-[0.12em] text-body" style={MONO}>
                       {String(i + 1).padStart(2, "0")}
                     </span>

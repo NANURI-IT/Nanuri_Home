@@ -212,7 +212,7 @@ function FlowNode({ s, i }: { s: FlowStep; i: number }) {
   const gate = Boolean(s.stamp); // 07 채택 판정만 사람 승인 면. 02는 ◆ 글리프만.
   return (
     <motion.li
-      variants={fadeUpSm}
+      variants={fadeUpSm} data-scroll-fade
       // md 미만: 레일 카드(폭 % → 다음 단계가 살짝 보임). md: 2열 격자. lg: 3열 두 줄 뱀 모양(SNAKE).
       className={cn("relative w-[80%] shrink-0 snap-start sm:w-[44%] md:w-auto", SNAKE[i])}
     >

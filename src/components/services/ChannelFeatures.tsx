@@ -80,7 +80,7 @@ export default function ChannelFeatures() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Special Features</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">채널 서비스 특장점</h2>
@@ -102,7 +102,7 @@ export default function ChannelFeatures() {
           {specialFeatures.map((f) => (
             <motion.div
               key={f.title}
-              variants={item}
+              variants={item} data-scroll-fade
               className="glass rounded-2xl p-7 transition-all duration-400"
             >
               <div className="flex items-start gap-6">

@@ -265,7 +265,7 @@ export default function EsgPillars() {
               initial="hidden"
               whileInView="show"
               viewport={{ once: true, margin: "-80px" }}
-              variants={item}
+              variants={item} data-scroll-fade
             >
               {/* Background photo */}
               <div className="absolute inset-0">
@@ -376,7 +376,7 @@ export default function EsgPillars() {
               {p.items.map((it, i) => (
                 <motion.li
                   key={i}
-                  variants={item}
+                  variants={item} data-scroll-fade
                   className="glass glass-static group relative rounded-2xl overflow-hidden p-6"
                 >
                   <div className="flex items-start gap-4">

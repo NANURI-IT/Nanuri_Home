@@ -127,7 +127,7 @@ export default function BusinessAreas() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Business Areas</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">사업영역</h2>
@@ -142,7 +142,7 @@ export default function BusinessAreas() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <Link
             href={heroArea.href}
@@ -187,7 +187,7 @@ export default function BusinessAreas() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <Link
             href={aiAxTeaser.href}
@@ -327,7 +327,7 @@ export default function BusinessAreas() {
             const cardClass = "glass group relative rounded-2xl overflow-hidden transition-all duration-500 hover:-translate-y-1";
 
             return area.href ? (
-              <motion.div key={area.title} variants={item}>
+              <motion.div key={area.title} variants={item} data-scroll-fade>
                 <Link href={area.href} className={`${cardClass} block h-full`}>
                   {cardInner}
                 </Link>
@@ -335,7 +335,7 @@ export default function BusinessAreas() {
             ) : (
               <motion.div
                 key={area.title}
-                variants={item}
+                variants={item} data-scroll-fade
                 className={`${cardClass} glass-static`}
               >
                 {cardInner}

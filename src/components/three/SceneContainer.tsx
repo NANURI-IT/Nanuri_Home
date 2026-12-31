@@ -14,7 +14,8 @@ export default function SceneContainer() {
   const isDark = theme === "dark";
   const isHome = pathname === "/";
   const [isTabActive, setIsTabActive] = useState(true);
-  const [isMobile, setIsMobile] = useState(false);
+  // 화면 크기를 확인하기 전(null)에는 그리지 않아, 휴대폰에서 3D가 잠깐 켜졌다 꺼지지 않게 합니다.
+  const [isMobile, setIsMobile] = useState<boolean | null>(null);
 
   useEffect(() => {
     const onVisibility = () => setIsTabActive(!document.hidden);
@@ -32,7 +33,7 @@ export default function SceneContainer() {
   }, []);
 
   if (!isDark) return null;
-  if (isMobile) return null;
+  if (isMobile !== false) return null;
 
   const paused = !isTabActive;
 

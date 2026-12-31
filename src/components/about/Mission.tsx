@@ -51,7 +51,7 @@ export default function Mission() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Mission</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">
@@ -75,7 +75,7 @@ export default function Mission() {
           {values.map((v) => (
             <motion.div
               key={v.title}
-              variants={item}
+              variants={item} data-scroll-fade
               className="glass glass-static group relative rounded-2xl overflow-hidden transition-shadow duration-500"
             >
               <div className="relative z-10 p-8 text-center">

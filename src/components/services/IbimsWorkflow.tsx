@@ -20,7 +20,7 @@ export default function IbimsWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Workflow</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">업무 구성도</h2>
@@ -34,7 +34,7 @@ export default function IbimsWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <ZoomableImage
             src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/ibims-workflow.webp`}
@@ -50,7 +50,7 @@ export default function IbimsWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <Link
             href="/contact"

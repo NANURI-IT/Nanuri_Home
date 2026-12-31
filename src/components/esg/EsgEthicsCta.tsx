@@ -20,7 +20,7 @@ export default function EsgEthicsCta() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, margin: "-80px" }}
-        variants={item}
+        variants={item} data-scroll-fade
       >
         <div className="text-center mb-10">
           <span

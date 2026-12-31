@@ -64,7 +64,7 @@ export default function SiLoanSystem() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Loan System</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">여신 시스템</h2>
@@ -80,7 +80,7 @@ export default function SiLoanSystem() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           {/* Flow grid — each column contains header + its blocks */}
           <motion.div
@@ -108,7 +108,7 @@ export default function SiLoanSystem() {
                 {stage.blocks.map((block) => (
                   <motion.div
                     key={block.title}
-                    variants={item}
+                    variants={item} data-scroll-fade
                     className="rounded-xl border border-line/80 bg-surface p-4 hover:border-navy/20 hover:shadow-md transition-all duration-300"
                   >
                     <h4 className="card-title font-bold text-navy border-b border-line pb-2 mb-3">
@@ -135,7 +135,7 @@ export default function SiLoanSystem() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <Link
             href="/contact"

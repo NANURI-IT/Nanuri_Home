@@ -19,7 +19,7 @@ export default function AboutHero() {
         initial="hidden"
         whileInView="show"
         viewport={{ once: true }}
-        variants={item}
+        variants={item} data-scroll-fade
       >
         <span className="text-xs font-semibold text-navy tracking-widest uppercase">About Us</span>
 

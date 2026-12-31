@@ -35,7 +35,7 @@ export default function SiServiceList() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Services</span>
           <h2 className="mt-3 text-2xl md:text-[28px] font-bold text-ink tracking-tight">제공 서비스</h2>
@@ -51,7 +51,7 @@ export default function SiServiceList() {
           {services.map((service) => (
             <motion.div
               key={service}
-              variants={item}
+              variants={item} data-scroll-fade
               className="glass group relative rounded-xl overflow-hidden transition-shadow duration-400"
             >
               <div className="relative z-10 px-5 py-4 flex items-center gap-3">

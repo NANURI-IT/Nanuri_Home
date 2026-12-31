@@ -285,7 +285,7 @@ export default function BusinessPerformance() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">
             Business & Performance
@@ -306,7 +306,7 @@ export default function BusinessPerformance() {
           {businessAreas.map((b, i) => (
             <motion.li
               key={b.title}
-              variants={item}
+              variants={item} data-scroll-fade
               className="glass glass-static rounded-2xl p-6 group flex items-start gap-4"
             >
               <div
@@ -342,7 +342,7 @@ export default function BusinessPerformance() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <div className="flex items-center gap-3 mb-6">
             <span

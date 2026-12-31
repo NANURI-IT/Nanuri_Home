@@ -51,7 +51,7 @@ export default function CaseStudies() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Case Studies</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">구축 사례</h2>
@@ -68,7 +68,7 @@ export default function CaseStudies() {
           viewport={{ once: true, margin: "-80px" }}
         >
           {cases.map((caseItem, i) => (
-            <motion.div key={caseItem.title} variants={item}>
+            <motion.div key={caseItem.title} variants={item} data-scroll-fade>
               <Link
                 href="/about#history"
                 className="glass group relative rounded-2xl overflow-hidden transition-all duration-500 hover:-translate-y-1 block h-full"

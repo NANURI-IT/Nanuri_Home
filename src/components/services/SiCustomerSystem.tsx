@@ -49,7 +49,7 @@ export default function SiCustomerSystem() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Customer Management</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">고객 관리 시스템</h2>
@@ -65,7 +65,7 @@ export default function SiCustomerSystem() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           {/* Center hub */}
           <div className="flex justify-center mb-10">
@@ -86,7 +86,7 @@ export default function SiCustomerSystem() {
             {aspects.map((a) => (
               <motion.div
                 key={a.title}
-                variants={item}
+                variants={item} data-scroll-fade
                 className="glass group rounded-2xl p-5 transition-all duration-300 text-center"
               >
                 <div className="w-10 h-10 mx-auto rounded-xl bg-raised flex items-center justify-center text-navy group-hover:bg-navy group-hover:text-white transition-all duration-300">

@@ -31,7 +31,7 @@ export default function CoreSolution() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-60px" }}
-            variants={slideLeft}
+            variants={slideLeft} data-scroll-fade
           >
             {/* Animated grid */}
             <div
@@ -133,7 +133,7 @@ export default function CoreSolution() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: "-60px" }}
-            variants={slideRight}
+            variants={slideRight} data-scroll-fade
           >
             <div
               className="inline-flex items-center gap-3 text-[11px] uppercase tracking-[0.15em] mb-4"

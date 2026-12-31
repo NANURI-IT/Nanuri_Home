@@ -87,7 +87,7 @@ export default function StoWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Workflow</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">업무 구성도</h2>
@@ -103,7 +103,7 @@ export default function StoWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <div className="bg-navy rounded-xl px-6 py-3.5 mb-6 text-center">
             <span className="card-title font-bold text-white">토큰증권 업무 구성도</span>
@@ -117,7 +117,7 @@ export default function StoWorkflow() {
             viewport={{ once: true, margin: "-40px" }}
           >
             {bizSystem.map((group) => (
-              <motion.div key={group.title} variants={item}>
+              <motion.div key={group.title} variants={item} data-scroll-fade>
                 <PillGroup title={group.title} subs={group.subs} />
               </motion.div>
             ))}
@@ -130,7 +130,7 @@ export default function StoWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <div className="bg-gold rounded-xl px-6 py-3.5 mb-6 text-center max-w-xs mx-auto">
             <span className="card-title font-bold text-white">토큰증권 채널</span>
@@ -144,7 +144,7 @@ export default function StoWorkflow() {
             viewport={{ once: true, margin: "-40px" }}
           >
             {bizChannel.map((group) => (
-              <motion.div key={group.title} variants={item}>
+              <motion.div key={group.title} variants={item} data-scroll-fade>
                 <PillGroup title={group.title} subs={group.subs} accent />
               </motion.div>
             ))}
@@ -157,7 +157,7 @@ export default function StoWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <Link
             href="/contact"

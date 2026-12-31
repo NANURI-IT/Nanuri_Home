@@ -93,7 +93,7 @@ export default function PropWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">Workflow</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">업무 구성도</h2>
@@ -108,7 +108,7 @@ export default function PropWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-60px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           {/* Top title bar */}
           <div className="flex flex-col lg:flex-row gap-4 mb-6">
@@ -152,7 +152,7 @@ export default function PropWorkflow() {
                   {bizBlocks.map((block) => (
                     <motion.div
                       key={block.title}
-                      variants={item}
+                      variants={item} data-scroll-fade
                       className="glass rounded-xl p-4 transition-all duration-300"
                     >
                       <h4 className="card-meta font-bold text-white bg-navy/75 rounded-lg px-3 py-2 mb-3 text-center">
@@ -217,7 +217,7 @@ export default function PropWorkflow() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <Link
             href="/contact"

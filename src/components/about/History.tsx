@@ -160,7 +160,7 @@ export default function History() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          variants={item}
+          variants={item} data-scroll-fade
         >
           <span className="text-xs font-semibold text-navy tracking-widest uppercase">History</span>
           <h2 className="mt-3 text-2xl md:text-[32px] font-bold text-ink tracking-tight">나누리아이티 연혁</h2>
@@ -187,7 +187,7 @@ export default function History() {
               initial="hidden"
               whileInView="show"
               viewport={{ once: true, margin: "-40px" }}
-              variants={item}
+              variants={item} data-scroll-fade
             >
               {/* Year badge */}
               <div className="flex items-center gap-4 mb-5">
